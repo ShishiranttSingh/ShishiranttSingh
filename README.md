@@ -5,7 +5,7 @@
 <a href="https://github.com/ShishiranttSingh"><img src="https://img.shields.io/badge/GitHub-0a0a0b?style=for-the-badge&logo=github&logoColor=c6ff3d"/></a>
 <a href="https://shishirantt-portfolio.adsprofusernew.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-0a0a0b?style=for-the-badge&logo=cloudflare&logoColor=c6ff3d"/></a>
 <!-- TODO: replace with your LinkedIn profile URL -->
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=5ef2ff"/></a>
+<a href="https://www.linkedin.com/in/shishirant-singh"><img src="https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=5ef2ff"/></a>
 <a href="mailto:shishirantsingh@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0b?style=for-the-badge&logo=gmail&logoColor=5ef2ff"/></a>
 <!-- TODO: link your resume PDF -->
 <a href="#"><img src="https://img.shields.io/badge/Resume-0a0a0b?style=for-the-badge&logo=readdotcv&logoColor=c6ff3d"/></a>
@@ -65,26 +65,47 @@ status    → open to entry-level SWE / Backend / Full-Stack / Applied AI roles
 <!-- TODO: replace each "#" below with the real repo URL -->
 <table width="100%">
 <tr>
-<td width="50%"><a href="#"><img src="./assets/projects/docqa.svg" alt="DocQA" width="100%"/></a></td>
-<td width="50%"><a href="#"><img src="./assets/projects/quantpilot.svg" alt="QuantPilot" width="100%"/></a></td>
+<td width="50%"><a href="#"><img src="./assets/projects/docqa.svg" alt="DocQA" width="100%"/></a><p align="center"><sub>&nbsp;</sub></p></td>
+<td width="50%"><a href="#"><img src="./assets/projects/quantpilot.svg" alt="QuantPilot" width="100%"/></a><p align="center"><sub>🔨 <b>Under construction</b></sub></p></td>
 </tr>
 <tr>
-<td width="50%"><a href="#"><img src="./assets/projects/pixelpilot.svg" alt="PixelPilot" width="100%"/></a></td>
-<td width="50%"><a href="#"><img src="./assets/projects/easyresume.svg" alt="EasyResume" width="100%"/></a></td>
+<td width="50%"><a href="#"><img src="./assets/projects/pixelpilot.svg" alt="PixelPilot" width="100%"/></a><p align="center"><sub>&nbsp;</sub></p></td>
+<td width="50%"><a href="#"><img src="./assets/projects/easyresume.svg" alt="EasyResume" width="100%"/></a><p align="center"><sub>&nbsp;</sub></p></td>
+</tr>
+<tr>
+<td width="50%"><a href="#"><img src="./assets/projects/deepfake.svg" alt="Deepfake Detection" width="100%"/></a><p align="center"><sub>&nbsp;</sub></p></td>
+<td width="50%"><a href="#"><img src="./assets/projects/fakenews.svg" alt="Fake News Detection" width="100%"/></a><p align="center"><sub>&nbsp;</sub></p></td>
+</tr>
+<tr>
+<td width="50%"><a href="#"><img src="./assets/projects/resolveops.svg" alt="ResolveOps" width="100%"/></a><p align="center"><sub>🔨 <b>Under construction</b></sub></p></td>
+<td width="50%"><a href="#"><img src="./assets/projects/commerceiq.svg" alt="CommerceIQ" width="100%"/></a><p align="center"><sub>🔨 <b>Under construction</b></sub></p></td>
 </tr>
 </table>
-
-<div align="center">
-<sub><b>Also built</b> — Deepfake Video Detection (fine-tuned ResNet-18, OpenCV/MTCNN, majority-vote video-level predictions) · Fake News Detection (TF-IDF + Logistic Regression, 5-fold CV, served via Flask)</sub>
-</div>
-
-<br/>
 
 ## `~/how-i-build`
 
 <div align="center">
 <img src="./assets/pipeline.svg" alt="Animated pipeline: ingest, embed, retrieve, fuse, generate, observe" width="100%"/>
 </div>
+
+<br/>
+
+## `~/links`
+
+<div align="center">
+
+<a href="https://shishirantt-portfolio.adsprofusernew.workers.dev/"><img src="https://img.shields.io/badge/%E2%86%97%20VISIT%20MY%20PORTFOLIO-c6ff3d?style=for-the-badge&labelColor=0a0a0b&color=c6ff3d" alt="Visit my portfolio"/></a>
+
+</div>
+
+<br/>
+
+| | |
+|:--|:--|
+| 🌐 **Portfolio** | [shishirantt-portfolio.adsprofusernew.workers.dev](https://shishirantt-portfolio.adsprofusernew.workers.dev/) |
+| 💻 **GitHub** | [github.com/ShishiranttSingh](https://github.com/ShishiranttSingh) |
+| 💼 **LinkedIn** | <!-- TODO: replace with your LinkedIn URL --> [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) |
+| ✉️ **Email** | [shishirantsingh@gmail.com](mailto:shishirantsingh@gmail.com) |
 
 <br/>
 
